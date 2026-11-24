@@ -4,8 +4,6 @@ HARBOR_BUILD_PLAN.md
 *.scratch.md
 
 # Environment and secrets (NEVER commit)
-.env
-.env.*
 !.env.example
 backend/.env
 backend/.env.*
@@ -48,7 +46,6 @@ test-results/
 coverage/
 
 # IDE / OS / Scratch
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -56,3 +53,4 @@ Thumbs.db
 *.sqlite
 *.db
 
+config.bat
