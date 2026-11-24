@@ -421,6 +421,8 @@ def create_mcp_server(session_factory: sessionmaker = SessionLocal) -> FastMCP:
             day_events_map = {}
             from datetime import timedelta
 
+import utils.transport
+import utils.session
             for off in range(days):
                 cur_d = sdate + timedelta(days=off)
                 guests, away_ids, _ = load_day_events(db, hh_uuid, cur_d)
